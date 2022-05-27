@@ -38,7 +38,7 @@ You can find the example output files from 'examples/output/Mesosutterella_multi
 > 7. core contig alignment coverage (5. / 6.)
 > 8. aligned core contig count
 > 9. core contig count
-> 10. **core contig retrieval rate (8. / 9.)**: In the paper, we considered the core contig is genuine if the core contig retrieval rate is higher than 0.95. Therefore, in this example case, we filter out the Mesosutterella_multiformis's core contig as its core contig retrieval rate is 0.86.
+> 10. **core contig retrieval rate (8. / 9.)**: In the paper, we considered the core contig is genuine if the core contig retrieval rate is higher than 0.95. Therefore, in this example case, we filter out the Mesosutterella_multiformis's core contig as its core contig retrieval rate is 0.867.
 
 
 ### Publication dataset
